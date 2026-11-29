@@ -1,7 +1,9 @@
-streamlit>=1.40,<2
+streamlit>=1.52,<2
 lightgbm>=4.5,<5
 scikit-learn>=1.6,<1.9
 shap>=0.46,<0.51
 pandas>=2.2,<3
 numpy>=1.26,<2.4
 matplotlib>=3.8,<4
+altair>=5.4,<7
+lxml>=5,<8
